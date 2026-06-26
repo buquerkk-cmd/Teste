@@ -1,0 +1,121 @@
+<!DOCTYPE html><html lang="pt-BR"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Início | BioVita Dermo</title>
+<meta name="description" content="BioVita Dermo — skincare funcional, estética premium e responsabilidade ambiental.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<meta property="og:title" content="Início | BioVita Dermo"><meta property="og:description" content="BioVita Dermo — skincare funcional, estética premium e responsabilidade ambiental."><meta property="og:type" content="website"><meta property="og:image" content="assets/hero-stand.jpg">
+<link rel="stylesheet" href="css/style.css">
+</head><body><a class="skip-link" href="#main">Pular para o conteúdo</a>
+<header class="site-header">
+  <div class="header-left">
+    <button class="hamburger" data-open-menu aria-label="Abrir menu"><span></span><span></span></button>
+    <a class="header-action hide-md" href="produtos.html">Coleção</a>
+  </div>
+  <a class="brand" href="index.html" aria-label="BioVita Dermo">BioVita<small>Dermo</small></a>
+  <nav class="header-right" aria-label="Ações rápidas">
+    <a class="header-action" href="pesquisa.html" data-open-search>Pesquisa</a>
+    <a class="header-action hide-md" href="diagnostico.html">Diagnóstico</a>
+    <a class="header-action cart-link" href="finalizar.html" data-open-cart>Cesto <span class="cart-count" data-cart-count>0</span></a>
+    <a class="header-action hide-md" href="atendimento.html">Ajuda</a>
+  </nav>
+</header>
+
+<div class="menu-overlay" id="menuOverlay" aria-hidden="true">
+  <button class="menu-close" data-close-menu aria-label="Fechar menu">×</button>
+  <aside class="menu-panel">
+    <div class="menu-logo">BioVita<span>Dermo</span></div>
+    <nav class="menu-nav"><a class="active" href="index.html">Início</a>
+<a class="" href="produtos.html">Produtos</a>
+<a class="" href="diagnostico.html">Diagnóstico</a>
+<a class="" href="kits.html">Kits</a>
+<a class="" href="sobre.html">Sobre</a>
+<a class="" href="sustentabilidade.html">Sustentabilidade</a>
+<a class="" href="atendimento.html">Atendimento</a></nav>
+  </aside>
+  <section class="menu-content">
+    <div>
+      <div class="menu-block-title">Coleção dermatológica</div>
+      <div class="menu-list"><a href="produto-seboclin.html"><span class="num">01</span><span><span class="name">Seboclin</span><span class="desc">Limpeza</span></span></a>
+<a href="produto-keraclin.html"><span class="num">02</span><span><span class="name">Keraclin</span><span class="desc">Renovação</span></span></a>
+<a href="produto-acnexyl.html"><span class="num">03</span><span><span class="name">Acnexyl</span><span class="desc">Antiacne</span></span></a>
+<a href="produto-anexregen.html"><span class="num">04</span><span><span class="name">Anexregen</span><span class="desc">Reparação</span></span></a></div>
+    </div>
+    <div>
+      <div class="menu-block-title">Rotinas</div>
+      <div class="menu-list">
+        <a href="produtos.html?f=oleosidade"><span class="num">01</span><span><span class="name">Pele oleosa</span><span class="desc">Limpeza e controle</span></span></a>
+        <a href="produtos.html?f=acne"><span class="num">02</span><span><span class="name">Acne</span><span class="desc">Cuidado antiacne</span></span></a>
+        <a href="produtos.html?f=manchas"><span class="num">03</span><span><span class="name">Manchas pós-acne</span><span class="desc">Uniformização</span></span></a>
+        <a href="diagnostico.html"><span class="num">04</span><span><span class="name">Diagnóstico</span><span class="desc">Montar rotina</span></span></a>
+      </div>
+      <p class="menu-note">BioVita Dermo é a linha dermocosmética da BioVita Farma. Este site simula uma experiência profissional de marca, catálogo e fechamento para apresentação educacional.</p>
+    </div>
+  </section>
+</div>
+
+<div class="search-overlay" id="searchOverlay" aria-label="Pesquisa BioVita">
+  <button class="search-close" data-close-search aria-label="Fechar pesquisa">×</button>
+  <div class="search-box">
+    <h2 class="search-title">Pesquisa</h2>
+    <input class="search-field" id="overlaySearchInput" type="search" placeholder="Produto, ativo ou necessidade">
+    <div class="search-suggestions">
+      <button class="chip" data-search-chip="acne">Acne</button>
+      <button class="chip" data-search-chip="oleosidade">Oleosidade</button>
+      <button class="chip" data-search-chip="manchas">Manchas</button>
+      <button class="chip" data-search-chip="ácido salicílico">Ácido salicílico</button>
+      <button class="chip" data-search-chip="tranexâmico">Tranexâmico</button>
+    </div>
+    <div class="search-results" id="overlaySearchResults"></div>
+  </div>
+</div>
+
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="cart-drawer" id="cartDrawer" aria-label="Meu plano BioVita">
+  <div class="drawer-head"><span class="drawer-title">Meu plano</span><button data-close-cart aria-label="Fechar carrinho">×</button></div>
+  <div class="drawer-body" id="cartItems"></div>
+  <div class="drawer-foot">
+    <div class="total-row"><span>Total estimado</span><strong data-cart-total>R$ 0,00</strong></div>
+    <a class="btn dark block" href="finalizar.html">Gerar ficha</a>
+  </div>
+</aside><main id="main" class="page">
+<section class="hero">
+  <div class="hero-copy">
+    <div class="hero-kicker">Linha dermocosmética · BioVita Farma</div>
+    <h1 class="hero-title">Da ciência<br>ao cuidado<em>skincare funcional</em></h1>
+    <div class="hero-bottom">
+      <p class="hero-text">Rotinas dermatológicas para limpeza, renovação, tratamento antiacne e reparação cutânea. Estética premium, comunicação clara e cuidado consciente.</p>
+      <div class="hero-actions"><a class="btn dark" href="produtos.html">Conhecer produtos</a><a class="btn light" href="diagnostico.html">Montar rotina</a></div>
+    </div>
+  </div>
+  <div class="hero-media"><img src="assets/hero-stand.jpg" alt="Estande BioVita Dermo com produtos"><div class="hero-brand-watermark">BioVita</div></div>
+</section>
+<section class="service-strip">
+  <div class="service-item"><strong>01</strong><span>Limpeza</span></div><div class="service-item"><strong>02</strong><span>Renovação</span></div><div class="service-item"><strong>03</strong><span>Antiacne</span></div><div class="service-item"><strong>04</strong><span>Reparação</span></div>
+</section>
+<section class="editorial-section"><div class="container"><div class="section-grid"><h2 class="section-title fade-up">Uma rotina.<br>Quatro funções.</h2><p class="section-lead fade-up">O site BioVita Dermo foi redesenhado como uma experiência de marca: poucas palavras, navegação clara, páginas próprias e produto como protagonista. A estética é silenciosa; a função é objetiva.</p></div><div class="routine-grid">
+  <a class="routine-card fade-up" href="produto-seboclin.html"><span class="num">01 | LIMPEZA</span><h3>Seboclin</h3><p>Controle de oleosidade e limpeza de poros com ácido salicílico.</p></a>
+  <a class="routine-card fade-up" href="produto-keraclin.html"><span class="num">02 | RENOVAÇÃO</span><h3>Keraclin</h3><p>Textura mais uniforme e renovação cutânea em rotina progressiva.</p></a>
+  <a class="routine-card fade-up" href="produto-acnexyl.html"><span class="num">03 | ANTIACNE</span><h3>Acnexyl</h3><p>Cuidado antiacne pontual com comunicação responsável.</p></a>
+  <a class="routine-card fade-up" href="produto-anexregen.html"><span class="num">04 | REPARAÇÃO</span><h3>Anexregen</h3><p>Uniformização do tom e suporte à barreira cutânea.</p></a>
+</div></div></section>
+<section class="editorial-section"><div class="container"><div class="section-grid"><div><div class="page-kicker">Coleção dermatológica</div><h2 class="section-title">Produtos</h2></div><p class="section-lead">Fotos reais dos produtos, descrição em HTML e navegação para páginas individuais. Nada de cartaz colado como conteúdo principal.</p></div><div style="margin-top:44px"><div class="featured-products" data-featured-products></div></div></div></section>
+<section class="split-cta"><div><div class="page-kicker">Diagnóstico</div><h2 class="section-title">Conheça sua pele.</h2><p class="section-lead" style="margin:24px 0">Responda três perguntas e receba uma rotina recomendada com produtos adicionáveis ao plano.</p><a class="btn dark" href="diagnostico.html">Fazer diagnóstico</a></div><div><div class="page-kicker">Kits BioVita</div><h2 class="section-title">Preço sem imagem.</h2><p class="section-lead" style="margin:24px 0">A tabela de preços foi reconstruída como interface real, não como JPG. Melhor para leitura, celular e apresentação.</p><a class="btn light" href="kits.html">Ver kits e preços</a></div></section>
+</main><footer class="site-footer">
+  <div class="footer-top">
+    <div>
+      <div class="footer-brand">BioVita<span>Dermo</span></div>
+      <p class="footer-copy-text">Linha dermocosmética da BioVita Farma. Skincare funcional com estética premium, ativos reconhecidos e comunicação responsável.</p>
+      <div class="safety-badges"><span>Uso demonstrativo</span><span>Orientação consciente</span><span>Projeto educacional</span></div>
+    </div>
+    <div class="footer-col"><h3>Produtos</h3><a href="produto-seboclin.html">Seboclin</a><a href="produto-keraclin.html">Keraclin</a><a href="produto-acnexyl.html">Acnexyl</a><a href="produto-anexregen.html">Anexregen</a></div>
+    <div class="footer-col"><h3>Rotinas</h3><a href="diagnostico.html">Diagnóstico</a><a href="kits.html">Kits e preços</a><a href="produtos.html">Catálogo</a><a href="finalizar.html">Ficha de interesse</a></div>
+    <div class="footer-col"><h3>Institucional</h3><a href="sobre.html">Sobre a BioVita</a><a href="sustentabilidade.html">Sustentabilidade</a><a href="atendimento.html#faq">Perguntas frequentes</a><a href="atendimento.html#legal">Segurança e uso</a></div>
+    <div class="footer-col"><h3>Atendimento</h3><p>Consultoria no estande</p><p>WhatsApp demonstrativo</p><p>Segunda a sexta · 8h às 18h</p><div><span class="payment-pill">Pix</span><span class="payment-pill">Crédito</span><span class="payment-pill">Débito</span></div></div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2026 BioVita Farma — BioVita Dermo. Site protótipo para apresentação escolar.</p>
+    <p>As informações deste site não devem ser usadas para automedicação e não substituem orientação de profissional habilitado.</p>
+  </div>
+</footer>
+<script src="data/products.js"></script>
+<script src="js/app.js"></script></body></html>
